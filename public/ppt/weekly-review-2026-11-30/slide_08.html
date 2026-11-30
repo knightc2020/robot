@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 09-10</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 09-10</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">人形机器人 · 稀疏目标控制 / 触觉与零部件 · 自动手型设计</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="grid grid-cols-2 gap-8">                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">人形机器人 · 稀疏目标全身控制 · 11月20日</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">S-BFM：给终点与时刻<br>自己补全全身动作</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">通用全身跟踪器需要稠密参考轨迹，任务却只规定终点位置、姿态与到达时间；S-BFM 用空间接地、时间条件蒸馏与生成式微调，把稀疏时空目标直接变成带节奏的全身过渡。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>全局关节位置误差比最强基线降 32% 以上</li>
+                                <li>定点到达率从 43.5% 提升到 74.6%</li>
+                                <li>终点误差从 1.67 米压到 0.26 米</li>
+                                <li>已部署全尺寸 AGIBOT A3 人形机器人</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">&#9679; 86</span>
+                            <span>arxiv: 2611.27552</span>
+                        </div>
+                    </div>
+
+                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">触觉与零部件 · 自动手型设计 · 11月20日</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">Task2Hand：让智能体<br>自己设计灵巧手</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">灵巧手设计横跨几何、机器人描述文件、碰撞调试与策略训练；Task2Hand 把功能需求变成参数化手部模型，用按成本排序的接触、动力学、学习三道闸门筛选候选并留下证据记录。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>SAGE Hand 六棱柱 45.6%，LEAP 37.3%</li>
+                                <li>双色圆柱 70.8% 对 51.6%（匹配训练协议）</li>
+                                <li>带闸门路径 165 次试验保住 164 次抓取</li>
+                                <li>无闸门路径退化到 14 次</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">&#9679; 82</span>
+                            <span>arxiv: 2611.27967</span>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>
