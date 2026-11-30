@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 04：PyRUA-Dex</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 04</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">人形机器人 · 程序化灵巧操作 · 11月24日</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="flex gap-8">
+                    <div class="w-[428px] flex-shrink-0">
+                        <h2 class="font-serif text-[25pt] font-normal text-gray-900 leading-[1.2] mb-4">
+                            PyRUA-Dex：不采示教<br>让智能体写程序
+                        </h2>
+                        <div class="font-sans text-sm font-normal leading-[1.55]">
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2">核心创新点</h3>
+                            <p class="mb-3">灵巧操作的瓶颈是高质量示教：人类视频重定向不精确、遥操作没有力反馈、外骨骼采集难以规模化。PyRUA-Dex 让编码智能体直接编写程序化策略：探索阶段多个智能体并行搜索技能与组合方式，蒸馏智能体把成功尝试压成任务库与单一程序；细化阶段用随机化布局提升鲁棒性。</p>
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2">实验结果</h3>
+                            <ul class="list-disc pl-5 space-y-1">
+                                <li>Bench2Dex 得分 72.9，领先所有已训练策略</li>
+                                <li>DexJoCo 全随机化成功率 81.0%</li>
+                                <li>真实双臂两只 22 自由度手学会钢琴与书法</li>
+                                <li>从乐谱学一首新曲最快只需 30 分钟</li></ul>
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2 mt-3">行业价值</h3>
+                            <p>把「采示教」换成「写程序加仿真验收」，人力从遥操作台转到任务描述与验收；对多品种小批量的灵巧作业是更容易扩张的路径。</p>
+                        </div>
+                    </div>
+                    <div class="flex-1">
+                        <div class="bg-gray-50 border border-gray-200 p-6 mb-5">
+                            <div class="font-semibold text-sm text-gray-500 mb-2">论文信息</div>
+                            <p class="text-base font-medium mb-2">PyRUA-Dex: Learning Dexterous Manipulation by Writing Programs, Not Collecting Demonstrations</p>
+                            <p class="text-sm text-gray-600">2026-11-24 · 重要性评分: 92</p>
+                            <p class="text-sm text-gray-600">arXiv: <a href="https://arxiv.org/abs/2611.33144" class="text-[#002FA7] underline" target="_blank">2611.33144</a></p>
+                        </div>
+                        <div class="grid grid-cols-3 gap-4 mb-5">                            <div class="bg-[#002FA7] text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">72.9</div>
+                                <div class="text-xs mt-1">Bench2Dex 得分</div>
+                            </div>
+                            <div class="bg-black text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">81.0%</div>
+                                <div class="text-xs mt-1">全随机化成功率</div>
+                            </div>
+                            <div class="bg-gray-600 text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">30min</div>
+                                <div class="text-xs mt-1">学习新曲目</div>
+                            </div>
+</div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-[#002FA7] text-base leading-[1.5] flex-shrink-0">&#9679;</span>
+                            <p class="font-sans text-[13pt] font-normal text-gray-500 leading-[1.5] m-0">探索阶段的算力与失败重试成本未披露；程序化策略在接触丰富任务上的覆盖边界仍不清楚。</p>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

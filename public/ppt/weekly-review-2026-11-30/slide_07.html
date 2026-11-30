@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 07-08</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 07-08</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">软件与系统 · 生成策略效率 / 通用与具身智能 · 单步世界动作模型</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="grid grid-cols-2 gap-8">                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">软件与系统 · 生成式策略延迟 · 11月20日</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">GenPA：生成主干<br>只需一次前向</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">图像生成预训练带来指令跟随与空间理解，但推理时并不需要生成未来帧；GenPA 在生成主干上挂一个 19M 参数的动作回归适配器，部署时只做一次主干前向加一次回归。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>LIBERO 99.10%，LIBERO-Plus 83.79%</li>
+                                <li>单张 H100 每动作块 20.9 毫秒</li>
+                                <li>比强 VLA 与世界动作基线快 1.7-3.4 倍</li>
+                                <li>无需额外大规模机器人数据预训练</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">&#9679; 84</span>
+                            <span>arxiv: 2611.27446</span>
+                        </div>
+                    </div>
+
+                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">通用与具身智能 · 单步世界动作模型 · 11月23日</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">VITA-WAM：一步 ODE<br>胜过十步采样</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">世界动作模型从纯噪声多步采样，每一步还要重复注入任务上下文，延迟居高不下；它用流潜空间对齐把观测流形与动作流形对齐，让潜观测表示直接传输成潜动作。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>LIBERO-Plus 比 10 步 FastWAM 高 21.47 个百分点</li>
+                                <li>LIBERO 上高 1.65 个百分点</li>
+                                <li>单次推理 55.67 毫秒，提速 2.10 倍</li>
+                                <li>收益来自对齐目标，无需任何蒸馏</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">&#9679; 82</span>
+                            <span>arxiv: 2611.31195</span>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

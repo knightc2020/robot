@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>趋势总结</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">TRENDS</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">趋势总结</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <h2 class="font-serif text-[36px] font-normal text-gray-900 mb-7 leading-[1.2]">本周三大技术趋势</h2>
+                <div class="grid grid-cols-3 gap-6">
+                    <div class="border border-gray-200 p-6">
+                        <div class="text-[#002FA7] text-3xl font-serif mb-3">01</div>
+                        <h3 class="font-semibold text-lg text-gray-900 mb-3">生成式策略按毫秒计价</h3>
+                        <p class="text-sm leading-[1.6]">GenPA 砍掉推理时的未来帧生成，单张 H100 每动作块 20.9 毫秒、比强基线快 1.7-3.4 倍，还能拿 LIBERO 99.10%；VITA-WAM 用流潜空间对齐让单步 ODE 在 LIBERO-Plus 胜过 10 步采样 21.47 个百分点，单次 55.67 毫秒；μMPC 干脆把约束求解预编译到 23 微秒。延迟第一次与精度被放在同一张表里比较。</p>
+                    </div>
+                    <div class="border border-gray-200 p-6">
+                        <div class="text-[#002FA7] text-3xl font-serif mb-3">02</div>
+                        <h3 class="font-semibold text-lg text-gray-900 mb-3">跨本体改走结构化接口</h3>
+                        <p class="text-sm leading-[1.6]">共享动作空间不再是唯一答案：OmniAct 把场景运动学建成图，一个策略驱动 100 万个程序化本体，双重留出回合 63.0%；Native LAM 的潜动作在没有迁移目标时就能跨机器人复现同一运动，3.8B VLA 在 RoboTwin 2.0 达 93.6%；Cairn 则把本体结构外的「往哪放」交给轨迹先验，冻结 VLA 从 24.5% 升到 95.1%。</p>
+                    </div>
+                    <div class="border border-gray-200 p-6">
+                        <div class="text-[#002FA7] text-3xl font-serif mb-3">03</div>
+                        <h3 class="font-semibold text-lg text-gray-900 mb-3">数据与环境变成可复用资产</h3>
+                        <p class="text-sm leading-[1.6]">RoboUniverse-10K 用 Real2Sim 造出 10,807 个可重置场景与 500 个专家复核任务，前沿 85.8% 对开源 2.6%-10.0% 的断层被摆上台面，1.7 万条轨迹把 35B 从 0.8% 拉到 21.2%；PyRUA-Dex 不采示教，让编码智能体写程序，真实双手学会钢琴与书法，新曲最快 30 分钟；Task2Hand 则把设计流程本身做成可审计的闸门。</p>
+                    </div>
+                </div>
+                <div class="mt-7 bg-gray-50 border border-gray-200 p-5">
+                    <div class="font-semibold text-sm text-gray-500 mb-2">本周总结</div>
+                    <p class="text-sm leading-[1.6]">12 篇论文的共同点是能力的位置在移动：从权重移到轨迹先验、运动学图与程序，从模型内部移到接口与闸门；效率也不再是附带指标，而是标题数字。证据等级需要区别对待——OmniAct 的 2000 个双重留出回合、Cairn 的 1941 个场景、S-BFM 的 A3 部署都有明确分母；DexWAC 只有两个真实任务，GenPA 的真机部分未给成功率与基线，Task2Hand 的 16 自由度对成本与可靠性的压力也尚未展开。</p>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

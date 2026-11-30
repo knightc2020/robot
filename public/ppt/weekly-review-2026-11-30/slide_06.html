@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 06：DexWAC</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 06</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">工业机械臂 · 世界模型强化学习 · 11月24日</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="flex gap-8">
+                    <div class="w-[428px] flex-shrink-0">
+                        <h2 class="font-serif text-[25pt] font-normal text-gray-900 leading-[1.2] mb-4">
+                            DexWAC：演员、世界模型<br>与评论家一次预训练
+                        </h2>
+                        <div class="font-sans text-sm font-normal leading-[1.55]">
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2">核心创新点</h3>
+                            <p class="mb-3">示教不只提供动作，还揭示动作如何改变世界。现有世界-动作模型只把未来预测当辅助损失，策略改进又把动力学与价值学成两个模型。DexWAC 在同一次机器人预训练中联合学习演员、动作条件世界模型与自助法评论家，世界模型直接预测动作块终点的视觉潜变量、本体感受、奖励与是否继续。</p>
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2">实验结果</h3>
+                            <ul class="list-disc pl-5 space-y-1">
+                                <li>不生成中间视频帧即可得到完整想象转移</li>
+                                <li>真实世界两个任务平均成功率 75%</li>
+                                <li>同一设置下 π0.5 为 45%</li>
+                                <li>世界模型比视频基线更准也更快，消融验证有效</li></ul>
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2 mt-3">行业价值</h3>
+                            <p>把想象压到动作块粒度、省掉中间帧生成，是世界模型进入实时控制回路的前提；同一表征同时供策略与价值，训练开销随之下降。</p>
+                        </div>
+                    </div>
+                    <div class="flex-1">
+                        <div class="bg-gray-50 border border-gray-200 p-6 mb-5">
+                            <div class="font-semibold text-sm text-gray-500 mb-2">论文信息</div>
+                            <p class="text-base font-medium mb-2">DexWAC: Jointly Pretraining Actor, World Model and Critic for Dexterous Manipulation</p>
+                            <p class="text-sm text-gray-600">2026-11-24 · 重要性评分: 87</p>
+                            <p class="text-sm text-gray-600">arXiv: <a href="https://arxiv.org/abs/2611.32654" class="text-[#002FA7] underline" target="_blank">2611.32654</a></p>
+                        </div>
+                        <div class="grid grid-cols-3 gap-4 mb-5">                            <div class="bg-[#002FA7] text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">75%</div>
+                                <div class="text-xs mt-1">真机平均成功率</div>
+                            </div>
+                            <div class="bg-black text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">45%</div>
+                                <div class="text-xs mt-1">π0.5 对照</div>
+                            </div>
+                            <div class="bg-gray-600 text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">1</div>
+                                <div class="text-xs mt-1">预训练阶段</div>
+                            </div>
+</div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-[#002FA7] text-base leading-[1.5] flex-shrink-0">&#9679;</span>
+                            <p class="font-sans text-[13pt] font-normal text-gray-500 leading-[1.5] m-0">仅两个真实任务，样本量有限；想象 rollout 与真机分布漂移时的可靠性未量化。</p>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

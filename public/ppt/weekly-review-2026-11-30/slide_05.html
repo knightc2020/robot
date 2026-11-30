@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 05：Cairn</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 05</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">工业机械臂 · 测试时引导 · 11月25日</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="flex gap-8">
+                    <div class="w-[428px] flex-shrink-0">
+                        <h2 class="font-serif text-[25pt] font-normal text-gray-900 leading-[1.2] mb-4">
+                            Cairn：不微调<br>把冻结 VLA 引到新布局
+                        </h2>
+                        <div class="font-sans text-sm font-normal leading-[1.55]">
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2">核心创新点</h3>
+                            <p class="mb-3">VLA 把「物体该放到哪里」与训练时见过的布局绑在一起：物体挪位或通路被挡就会放错位置甚至撞上去。Cairn 不碰策略权重，在测试时用学到的 SE(3) 物体轨迹引导夹爪中物体的运动，一个小的点云先验与 VLA 构成双向反馈的两层规划器。</p>
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2">实验结果</h3>
+                            <ul class="list-disc pl-5 space-y-1">
+                                <li>1941 个移位加障场景：24.5% 提升到 95.1%</li>
+                                <li>高于在同一批布局上微调过的 pi0.5</li>
+                                <li>LIBERO-PRO 27.3% 到 38.0%，标准 LIBERO 不掉点</li>
+                                <li>纯仿真先验在真实 Franka 上引导冻结 DROID</li></ul>
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2 mt-3">行业价值</h3>
+                            <p>把基础策略与按工位定制的引导层拆开：布局一变只重训便宜的仿真先验，既不重采数据，也不会磨损基座技能。</p>
+                        </div>
+                    </div>
+                    <div class="flex-1">
+                        <div class="bg-gray-50 border border-gray-200 p-6 mb-5">
+                            <div class="font-semibold text-sm text-gray-500 mb-2">论文信息</div>
+                            <p class="text-base font-medium mb-2">Cairn: Steering a Frozen VLA Around New Layouts with 3D Object Trajectories</p>
+                            <p class="text-sm text-gray-600">2026-11-25 · 重要性评分: 90</p>
+                            <p class="text-sm text-gray-600">arXiv: <a href="https://arxiv.org/abs/2611.34914" class="text-[#002FA7] underline" target="_blank">2611.34914</a></p>
+                        </div>
+                        <div class="grid grid-cols-3 gap-4 mb-5">                            <div class="bg-[#002FA7] text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">95.1%</div>
+                                <div class="text-xs mt-1">移位场景成功率</div>
+                            </div>
+                            <div class="bg-black text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">0</div>
+                                <div class="text-xs mt-1">权重更新次数</div>
+                            </div>
+                            <div class="bg-gray-600 text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">1,941</div>
+                                <div class="text-xs mt-1">评测场景数</div>
+                            </div>
+</div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-[#002FA7] text-base leading-[1.5] flex-shrink-0">&#9679;</span>
+                            <p class="font-sans text-[13pt] font-normal text-gray-500 leading-[1.5] m-0">依赖干净分割与一次抓取成功；重抓、打滑、柔性负载与长程多物体任务均未展示。</p>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

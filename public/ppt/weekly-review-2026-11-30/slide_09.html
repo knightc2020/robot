@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 11-12</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 11-12</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">通用与具身智能 · 潜动作预训练 / 软件与系统 · 规模化环境</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="grid grid-cols-2 gap-8">                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">通用与具身智能 · 视频世界模型预训练 · 11月23日</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">Native LAM：把视频<br>世界模型变成教师</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">机器人视频缺动作标签，潜动作模型又要从零训练逆动力学与前向动力学；Native LAM 让一个预训练视频扩散 Transformer 同时充当两者，用可学习的 dynamics registers 作唯一因果桥梁。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>在「只差运动」的反事实帧对上训练</li>
+                                <li>潜动作在 LARY 上优于已有方法</li>
+                                <li>跨机器人、跨场景、从人手迁移到机械臂</li>
+                                <li>3.8B VLA 在 RoboTwin 2.0 达 93.6%，真机超 pi_0.5</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">&#9679; 84</span>
+                            <span>arxiv: 2611.30898</span>
+                        </div>
+                    </div>
+
+                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">软件与系统 · 规模化具身环境 · 11月23日</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">RoboUniverse-10K：<br>一万个可重置场景</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">具身智能体缺的不是模型，而是像软件沙箱一样可生成、可重置、可自动判分的规模化环境；它用自动化 Real2Sim 与质量筛选，从真实视频构建 10,807 个可交互物理场景。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>另留 500 个专家复核任务作零样本基准</li>
+                                <li>前沿系统成功率 85.8%，开源基线 2.6%-10.0%</li>
+                                <li>约 1.7 万条轨迹微调，35B 从 0.8% 到 21.2%</li>
+                                <li>迁移到四个基准与一台真实 Franka</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">&#9679; 86</span>
+                            <span>arxiv: 2611.31002</span>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>
