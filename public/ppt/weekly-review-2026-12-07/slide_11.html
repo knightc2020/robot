@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 12-13</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 12-13</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">人形机器人 · 多机协同搬运 / 社交导航</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="grid grid-cols-2 gap-8">                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">两台 G1 · 无动捕无先验地图</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">EgoCo：围绕物体<br>而不是围绕机器人协调</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">两台人形抬长物体穿过陌生楼宇，多数系统靠先装动捕、先建地图绕过去。EgoCo 只靠机载激光雷达、本体感受与机间通信，把流程围绕共享物体组织：规划器从第一视角选出物体路点，Kinematic-Consensus RL 再按刚体运动学把两台机器人各自的物体运动提案融合。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>十种多房间布局、2000 条仿真路线</li>
+                                <li>两台 Unitree G1 完成真机部署</li>
+                                <li>无需外部跟踪与先验地图</li>
+                                <li>显式学习滑移与跟踪误差的修正</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">&#9679; 88</span>
+                            <span>arxiv: 2612.04361</span>
+                        </div>
+                    </div>
+
+                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">第一人称人类视频 · 边走边交流</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">RoboLINE：一边走向目标<br>一边朝向说话的人</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">家庭、诊所、办公室里的机器人必须一边走向目标、一边与身边的人互动，但社交导航与对话交互通常被分开研究。RoboLINE 从多人第一人称视频中联合学习：用 3D 实体感知结合空间音频预测注视方向，以定时的 Look 控制表达，并把「朝向谁」与「往哪走」解耦。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>未见场景上无碰撞到达与路径效率最优</li>
+                                <li>real-to-sim 强化学习加重定向得到安全动作</li>
+                                <li>单卡 10 FPS 感知</li>
+                                <li>注视预测低于 100 毫秒</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">&#9679; 86</span>
+                            <span>arxiv: 2612.06297</span>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

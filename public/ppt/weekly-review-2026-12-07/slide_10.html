@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 10-11</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 10-11</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">软件与系统 · 视觉引导接口 / 通用与具身智能 · 视频预训练</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="grid grid-cols-2 gap-8">                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">改写想象中的未来</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">WASD：用视觉编辑<br>代替语言指令</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">通用智能体推理强却追不上控制频率，机器人基础模型跟得上却在分布外失效；常规结合方式是用自然语言下修正，语言接口既粗糙又费 token。WASD 让智能体直接改写世界动作模型「想象出来的未来画面」，用视觉编辑替代文字指令。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>LIBERO-Recover 上 OpenWAM 52.2% → 67.0%</li>
+                                <li>Cosmos 42.7% → 61.4%，追平 oracle 引导</li>
+                                <li>token 消耗降低四十余倍</li>
+                                <li>WASD-Tune 后训练达 71.8%，真机已验证</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">&#9679; 88</span>
+                            <span>arxiv: 2612.02446</span>
+                        </div>
+                    </div>
+
+                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">视频基础模型 · 开放权重</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">Praxis-1：从视频预训练<br>直接长到机器人控制</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">Praxis-1 建在 270 亿参数混合专家视频模型上：一个小动作专家读取视频主干，两者联合去噪下一段视频与下一段动作。论文的诊断很干净——在留出的 DROID 窗口上，从想象未来读出的动作误差约为从真实未来读出的五倍，说明剩余误差主要来自预测未来。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>两次联合去噪即可在单卡上实时控制</li>
+                                <li>DROID 微调版发布时位列 RoboLab-120 榜首</li>
+                                <li>同获最佳世界动作模型与最佳开源基础模型</li>
+                                <li>以 Apache 2.0 开放权重</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">&#9679; 86</span>
+                            <span>arxiv: 2612.04352</span>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

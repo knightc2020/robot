@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>趋势总结</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">TRENDS</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">趋势总结</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <h2 class="font-serif text-[36px] font-normal text-gray-900 mb-7 leading-[1.2]">本周三大技术趋势</h2>
+                <div class="grid grid-cols-3 gap-6">
+                    <div class="border border-gray-200 p-6">
+                        <div class="text-[#002FA7] text-3xl font-serif mb-3">01</div>
+                        <h3 class="font-semibold text-lg text-gray-900 mb-3">慢推理与快控制之间加一层「接口」</h3>
+                        <p class="text-sm leading-[1.6]">这一周没人再试图把 VLM 训进控制回路：COMPASS 把它编译成势场，真实双臂从 6.7% 到 76.7%；WASD 让它改写想象中的未来帧，OpenWAM 从 52.2% 到 67.0%、token 降四十余倍；Harness² 让编码智能体离线搭出技能与定位器，八个精细任务从 38.5% 到 69.0%。慢推理留在环外，快控制留在环内。</p>
+                    </div>
+                    <div class="border border-gray-200 p-6">
+                        <div class="text-[#002FA7] text-3xl font-serif mb-3">02</div>
+                        <h3 class="font-semibold text-lg text-gray-900 mb-3">后训练接管落地，且开始复用「坏信号」</h3>
+                        <p class="text-sm leading-[1.6]">RAPID 把教师当黑盒，一张消费卡一小时把四个真机任务从 20.51% 提到 89.72%、部署算力降 98.68%；Agentic Data Curation 让编码智能体反复修数据，25 个任务平均从 34.5% 到 98.0%；GigaEvo 把失败 rollout 当主要信号，BEHAVIOR-1K 平均 Q 分数 0.689；SuGA 则按噪声水平与模块路由梯度，补回 51%-95% 的专家差距。</p>
+                    </div>
+                    <div class="border border-gray-200 p-6">
+                        <div class="text-[#002FA7] text-3xl font-serif mb-3">03</div>
+                        <h3 class="font-semibold text-lg text-gray-900 mb-3">环境、身体与本体感受成为一等资产</h3>
+                        <p class="text-sm leading-[1.6]">RoMA 用 5000 个自动可验证的仿真环境，在零机器人数据下把 LIBERO-Pro 从 11.07% 推到 56.07%；SomaWAM 把关节力矩编成「关系码」，SIMPLE 达 96.7%、比最强基线高 21.5 个百分点；Praxis-1 更直接指出，世界动作模型的误差约五倍来自预测未来而不是读出动作。可复用资产正从权重转向环境与身体表示。</p>
+                    </div>
+                </div>
+                <div class="mt-7 bg-gray-50 border border-gray-200 p-5">
+                    <div class="font-semibold text-sm text-gray-500 mb-2">本周总结</div>
+                    <p class="text-sm leading-[1.6]">15 篇论文的共同点是「难点被重新安置」：接触控制被下沉给自动生成的技能，多任务冲突被路由到模块级梯度，数据缺陷被交给编码智能体，环境与身体表示被提到与权重同等的位置。证据等级仍需区别——UnloadBench 的 1000 个场景与 1125 次人工复核、SuGA 的两台真机、RoboLINE 的单卡 10 FPS 都有明确分母；而 HumiAct 的真机成功率、EgoCo 的 2000 条路线完成度、CogACT2 与 Praxis-1 的榜首口径仍缺细节。</p>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

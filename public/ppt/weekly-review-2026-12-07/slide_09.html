@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 08-09</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 08-09</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">工业机械臂 · 闭环基准 / 软件与系统 · 进化技能库</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="grid grid-cols-2 gap-8">                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">闭环基准 · 卡车卸货</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">UnloadBench：把「卸空一车」<br>当成一件事来打分</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">卸货与拆垛一直没有公认基准：感知在图片上打分、厂商在自家场地报节拍，没人能说明整套系统能否不砸坏货把车厢卸空。UnloadBench 让可替换的机器人在冻结物理场景中闭环作业，只认仿真核验过的结果，并用基准侧账本统计已送达、被扰动与受损的纸箱。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>1000 个场景由商用系统现场照片生成</li>
+                                <li>1125 次人工复核抓取与 704 次人工抓取作参照</li>
+                                <li>双世界模型排序抓取得 39 分，纯感知仅 3 分</li>
+                                <li>端到端策略几乎卸不动货</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">&#9679; 86</span>
+                            <span>arxiv: 2612.02100</span>
+                        </div>
+                    </div>
+
+                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">质量-多样性搜索 · 失败即信号</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">GigaEvo：把失败的 rollout<br>变成可复用的技能库</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">多数机器人学习把失败的 rollout 当噪声丢弃，GigaEvo 把它当主要信号。编码智能体编写可执行闭环控制器，父子代在同一任务配置上成对评测，从而逐次定位哪一处改进、哪一处退化；质量-多样性搜索保住有价值的分支，经验再蒸馏成技能、文字洞察与规划器。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>BEHAVIOR-1K 十四项任务平均 Q 分数 0.689</li>
+                                <li>MIKASA-Robo-VLA 98.36%、RoboMME 99.63%</li>
+                                <li>未见过的 RoboCasa365 厨房可直接操作</li>
+                                <li>完成跨本体 real-to-sim-to-real 迁移</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">&#9679; 88</span>
+                            <span>arxiv: 2612.02290</span>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

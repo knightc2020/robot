@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 06-07</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 06-07</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">通用与具身智能 · 智能体接口 / 精简 VLA</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="grid grid-cols-2 gap-8">                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">智能体 → 势场 → 冻结策略</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">COMPASS：把 VLM 决策<br>编译成实时势场</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">VLM 会推理但太慢太粗，进不了控制回路；视觉运动策略恰好相反。COMPASS 在执行前让智能体把指令与场景编译成动作空间上的有状态势场，运行时用势场评估冻结策略提出的每个动作块，接近目标时把控制权完整交还策略。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>四个真实双臂任务 6.7% → 76.7%</li>
+                                <li>控制回路内不再查询智能体</li>
+                                <li>保留接触丰富操作的反应性</li>
+                                <li>执行平滑，无需重训策略</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">&#9679; 88</span>
+                            <span>arxiv: 2611.37941</span>
+                        </div>
+                    </div>
+
+                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">极简架构 + 更好的监督</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">CogACT2：2.4B 的「简单」VLA<br>追上复杂模型</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">CogACT2 反着问：一个刻意保持简单的通用 VLA，靠有效监督与预训练能走多远。模型只有 VLM 加动作 Transformer、共 2.4B 参数；作者把异构演示统一到相机坐标系，并提出 ImageAct，用场景几何把静态图像转成机器人运动目标以扩充监督。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>多个仿真基准超过当前最优模型</li>
+                                <li>三台真实机器人完成双臂与灵巧手任务</li>
+                                <li>ImageAct 的增益经消融确认</li>
+                                <li>指出对 VLA 关键的训练与推理选择</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">&#9679; 89</span>
+                            <span>arxiv: 2611.37948</span>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>
