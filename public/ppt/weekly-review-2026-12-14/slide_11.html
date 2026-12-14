@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 12-13</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 12-13</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">人形机器人 · 单一策略多任务 / 人形机器人 · 真实场景基准</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="grid grid-cols-2 gap-8">                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">双评论家分离时间尺度</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">LoNG：一个策略同时学<br>行走、导航与注视</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">LoNG 把运动、导航与头部注视放进同一策略、同一训练阶段，不用人类动作参考、不用教师策略、也不加载预训练模块。它用两个独立评论家与时间视界，把秒级平衡和几秒后才兑现的路线选择分开。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>障碍与迷宫地形目标到达率 80.9%</li>
+                                <li>同一奖励、共享视界的对照仅 20.2%</li>
+                                <li>注视作为动作的一部分，由事后自监督先验引导</li>
+                                <li>真机同一策略上楼梯、绕障、抵达 20 米外目标</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">★ 86</span>
+                            <span>arxiv: 2612.15247</span>
+                        </div>
+                    </div>
+
+                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">用真实住宅重建基准</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">Humanoid World：50 个真实场景<br>照出长程短板</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">现有基准多用建模资产拼场景，缺视觉与几何保真度，也难支撑跨本体评测。Humanoid World 用激光雷达与 3D 高斯泼溅重建 50 个真实住宅、酒店、餐厅与办公室，再由编码智能体构建 1K 个通过物理校验的资产。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>100 个任务：40 基础交互、20 灵巧操作、40 长程组合</li>
+                                <li>资产覆盖刚体、铰接体、可变形体、颗粒与液体</li>
+                                <li>代表性 IL、VLA 与世界动作模型在长程任务上普遍吃力</li>
+                                <li>Unitree G1 基础交互可零样本迁移，长程需少量真机微调</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">★ 85</span>
+                            <span>arxiv: 2612.11498</span>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

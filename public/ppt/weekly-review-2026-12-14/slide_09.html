@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 08-09</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 08-09</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">软件与系统 · 原生操作智能体 / 通用与具身智能 · 动作残差</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="grid grid-cols-2 gap-8">                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">恒定状态 + 便宜的在线 RL</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">Phycoder：把对话历史<br>换成恒定马尔可夫状态</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">每帧和每段思考都拼进不断变长的对话，是 VLM 智能体成本失控的根源。Phycoder 把场景理解编译成 6-DoF 动作块，在实时 RGB 与物理回执构成的恒定状态里决策，再用 SPARK 从二值仿真奖励直接做强化学习。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>3.1k H100 小时达到 LIBERO 75.0%（PEAR 74.4%）</li>
+                                <li>算力省下 10 倍以上</li>
+                                <li>LIBERO-Plus 零样本 72.5%，领先 10.3 个百分点</li>
+                                <li>基于 Qwen3.8-27B，从第 0 步起训练全部 40 个任务</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">★ 87</span>
+                            <span>arxiv: 2612.15470</span>
+                        </div>
+                    </div>
+
+                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">「指令减观测」的残差</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">GAS：给纯运动学示范<br>补上缺失的动作标签</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">动捕手套与外骨骼记的是手去了哪里，而不是关节指令是什么——一旦发生接触，两者并不相同。GAS 从遥操作数据学「指令值减观测值」残差的条件生成模型，再用它为没有动作标签的运动学示范采样残差、重新打标。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>抓杯、插试管、拧瓶盖、叠毛巾同时优于两条基线</li>
+                                <li>超过「状态即动作」与固定启发式偏置</li>
+                                <li>六类任务零样本可用</li>
+                                <li>只需廉价遥操作数据，无需额外硬件标定</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">★ 87</span>
+                            <span>arxiv: 2612.17334</span>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

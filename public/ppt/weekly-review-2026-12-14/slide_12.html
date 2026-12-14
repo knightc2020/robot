@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 14-15</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 14-15</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">人形机器人 · 技能自获取 / 软件与系统 · 可引导预训练</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="grid grid-cols-2 gap-8">                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">不重训控制器的技能获取</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">AgentHOI：交互基础模型<br>加技能获取智能体</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">人形机器人的任务总会超出预定义技能，而重训控制器代价太高。AgentHOI 用前向-后向表征与无监督强化学习训练交互行为基础模型，让策略仅凭本体感知与物体位姿跟随提示；智能体再把潜行为组装成状态反馈程序。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>取箱、搬运、推、踢四项任务优于四个近期交互控制器</li>
+                                <li>四个没有预定义技能的任务取得 79.0% 留出成功率</li>
+                                <li>分阶段奖励程序为 69.9%</li>
+                                <li>真机完成货架放置、长程搬运与跌倒恢复</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">★ 84</span>
+                            <span>arxiv: 2612.07435</span>
+                        </div>
+                    </div>
+
+                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">VLM 只说做什么，WAM 负责怎么做</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">Steer-S1：可引导预训练<br>带来 55 点扩展增益</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">Steer-S1 让外部视觉语言模型只负责说清「做什么、对哪个物体、往哪动」，再由世界动作模型把这份引导翻译成精确动作。关键是在 6,500 小时 SteerData 上做可引导预训练，把异构示教与子任务指令、目标框、二维末端轨迹对齐。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>随预训练数据扩展，下游成功率提升 55 个百分点（标准预训练仅 11 点）</li>
+                                <li>RoboTwin 2.0 总体成功率 80.1%</li>
+                                <li>真机复杂推理任务超过 85%</li>
+                                <li>VLM token 用量降低 96% 以上</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">★ 83</span>
+                            <span>arxiv: 2612.15277</span>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

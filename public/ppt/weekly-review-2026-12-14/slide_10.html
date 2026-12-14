@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 10-11</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 10-11</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">工业机械臂 · 任务条件策略 / 工业机械臂 · 可变形线性物体</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="grid grid-cols-2 gap-8">                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">任务 ID 取代自由语言</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">LiteVA：950 万参数<br>塞进 30 Hz 控制回路</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">工业工作单元的任务早已由上游调度器给定，自由语言指令的开放语义其实是冗余的。LiteVA 用规范任务 ID 取代语言，把 9.54M 参数全部花在感知与控制上。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>RoboTwin 2.0 冻结测试集 78.5%，比 SmolVLA 高 48.2 个百分点</li>
+                                <li>参数少 47 倍</li>
+                                <li>真实工作单元 67/100 次试验成功，SmolVLA 为 50/100</li>
+                                <li>Jetson AGX Orin 上 50 动作块 14.2 ms，满足 33.3 ms 周期预算</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">★ 86</span>
+                            <span>arxiv: 2612.07734</span>
+                        </div>
+                    </div>
+
+                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">跨物理引擎学动力学</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">R-HDLO：四种仿真器<br>教会机器人穿软管</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">软管与线束是中空可变形线性物体，任何单一仿真器都难以可靠刻画。R-HDLO 用 AVBD、XPBD、关节胶囊链与有限元四种后端的数据联合训练以物体为中心的图动力学模型，再由真实交互在线修正潜在力学表征。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>多物理训练把留出后端节点 RMSE 降低 9.6%，最多 16.4%</li>
+                                <li>仿真布线成功率 81.3%，最佳单源学习模型 25.0%</li>
+                                <li>真机两个布线目标平均 62.5%</li>
+                                <li>每步重规划约 1.07 s，比直接仿真快 280 倍以上</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">★ 86</span>
+                            <span>arxiv: 2612.11634</span>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

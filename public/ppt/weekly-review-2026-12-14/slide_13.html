@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>趋势总结</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">TRENDS</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">趋势总结</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <h2 class="font-serif text-[36px] font-normal text-gray-900 mb-7 leading-[1.2]">本周三大技术趋势</h2>
+                <div class="grid grid-cols-3 gap-6">
+                    <div class="border border-gray-200 p-6">
+                        <div class="text-[#002FA7] text-3xl font-serif mb-3">01</div>
+                        <h3 class="font-semibold text-lg text-gray-900 mb-3">触觉与物理感知真正进入控制回路</h3>
+                        <p class="text-sm leading-[1.6]">TouchCompass 在三个时间尺度上把触觉接进世界动作模型，真机得分 73.75、比最强基线高 23 分；PhysGuide 靠主动视触探测把属性估计做到 98.00%，PhysVarBench 上 68.00%、比最强 VLA 基线高 47.63 个百分点；R-HDLO 用四种仿真后端的联合训练把软管布线从单源 25.0% 提到 81.3%。感知指标正从「看得清」转向「摸得准、算得对」。</p>
+                    </div>
+                    <div class="border border-gray-200 p-6">
+                        <div class="text-[#002FA7] text-3xl font-serif mb-3">02</div>
+                        <h3 class="font-semibold text-lg text-gray-900 mb-3">「更简单」在同一周被反复证明</h3>
+                        <p class="text-sm leading-[1.6]">FAR 删掉微调、未来画面想象与迭代去噪，只留冻结特征加 L1 回归，换来 LIBERO 98.50%、真实传送带 60% 对 0%、5.7 ms 延迟；LiteVA 用 9.54M 参数把 VLA 压进 30 Hz 控制周期，比 SmolVLA 高 48.2 个点且参数少 47 倍；Phycoder 把不断变长的对话换成恒定马尔可夫状态，3.1k H100 小时拿到 75.0%、算力省十倍。</p>
+                    </div>
+                    <div class="border border-gray-200 p-6">
+                        <div class="text-[#002FA7] text-3xl font-serif mb-3">03</div>
+                        <h3 class="font-semibold text-lg text-gray-900 mb-3">接口、数据与环境成为一等资产</h3>
+                        <p class="text-sm leading-[1.6]">CanonMimic 把跨本体迁移失败归因到动作缩放与坐标系这类人为约定，16 台未见本体零样本 94.4% 对 69.9%；Steer-S1 用 6,500 小时可引导预训练换来 55 点扩展增益；Humanoid World 用 50 个真实场景与 1K 个物理校验资产建基准；LeapBot-CE 把云端规划压成 0.34 MB 的接口。可复用的东西正从参数转向接口、数据与环境。</p>
+                    </div>
+                </div>
+                <div class="mt-7 bg-gray-50 border border-gray-200 p-5">
+                    <div class="font-semibold text-sm text-gray-500 mb-2">本周总结</div>
+                    <p class="text-sm leading-[1.6]">15 篇论文的共同点是把瓶颈从「模型不够大」换成「接口没对齐」：触觉要按时间尺度接、任务要用规范 ID 而不是自由语言、本体差异要先剥离人为约定。证据等级仍需区别——TouchCompass 有 32,081 条轨迹与真机得分、DexReach 有 177 个物体与 26 自由度真机闭环、PhysGuide 有新建的八任务基准；而 AgentHOI 的 79.0% 是仿真留出成功率、Humanoid World 的长程任务仍需真机微调、Steer-S1 的 55 点增益尚无跨任务验证。</p>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 06-07</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 06-07</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">软件与系统 · 轨迹世界模型 / 人形机器人 · 跨本体接口</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="grid grid-cols-2 gap-8">                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">VLA 无关的世界模型</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">AnyWM：从动作轨迹<br>读出意图，提前伸手</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">目标滚进隧道时人不会等它出来。AnyWM 不改任何 VLA 本体，只从其输出的动作轨迹里读意图：把轨迹切成短运动片段、按运动类型路由到共享专家，再结合场景演化重新生成动作。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>Peekaboo 33 个遮挡任务，六个 VLA 平均 52.9% → 78.2%</li>
+                                <li>几乎未微调的 VLA 从 11.8% 提升到 72.0%</li>
+                                <li>零样本迁移到训练中未出现的 GR00T N1.7（69.8% → 78.0%）</li>
+                                <li>真实机器人传送带包裹分拣 76.7%</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">★ 88</span>
+                            <span>arxiv: 2612.11135</span>
+                        </div>
+                    </div>
+
+                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">把约定与物理分开</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">CanonMimic：动作缩放<br>与坐标系才是迁移祸首</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">类人机器人之间的差异不只是质量、力矩与连杆长度，还有动作缩放、参考坐标系、默认姿态这类纯约定。CanonMimic 把观测、动作与本体描述统一映射到每个量都有物理含义的规范化接口，再训练形态条件策略。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>16 台未见类人机器人零样本跟踪成功率 94.4%</li>
+                                <li>同条件形态条件基线仅 69.9%</li>
+                                <li>单一策略跨本体，无需为目标本体微调</li>
+                                <li>指出跨本体研究长期混淆「物理差异」与「接口约定」</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">★ 87</span>
+                            <span>arxiv: 2612.17317</span>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>
