@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 02：PhysGuide</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 02</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">通用与具身智能 · 主动物理感知 · 12月8日</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="flex gap-8">
+                    <div class="w-[428px] flex-shrink-0">
+                        <h2 class="font-serif text-[25pt] font-normal text-gray-900 leading-[1.2] mb-4">
+                            PhysGuide：先探一探<br>再决定怎么动
+                        </h2>
+                        <div class="font-sans text-sm font-normal leading-[1.55]">
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2">核心创新点</h3>
+                            <p class="mb-3">质量、摩擦、重心这类属性看不出来，只能试。PhysGuide 让 LLM 智能体先做受控的视触探测，由一个共享全局 Transformer 估计器推断物理属性，再用估计值选择并修正操作动作——感知与决策合成一个闭环。</p>
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2">实验结果</h3>
+                            <ul class="list-disc pl-5 space-y-1">
+                                <li>物理属性估计的容差内验证准确率 98.00%</li>
+                                <li>新建 PhysVarBench 八任务平均成功率 68.00%</li>
+                                <li>比最强 VLA / 世界动作基线高 47.63 个百分点</li>
+                                <li>四个真实任务平均 51.25%，高 38.75 个百分点</li></ul>
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2 mt-3">行业价值</h3>
+                            <p>把「先试探」写成可执行策略，是机器人处理未知物体的通用套路；98% 的属性估计精度说明这一环已不再是瓶颈。</p>
+                        </div>
+                    </div>
+                    <div class="flex-1">
+                        <div class="bg-gray-50 border border-gray-200 p-6 mb-5">
+                            <div class="font-semibold text-sm text-gray-500 mb-2">论文信息</div>
+                            <p class="text-base font-medium mb-2">PhysGuide: Steering Robot Actions Through Active Physical Perception</p>
+                            <p class="text-sm text-gray-600">2026-12-08 · 重要性评分: 91</p>
+                            <p class="text-sm text-gray-600">arXiv: <a href="https://arxiv.org/abs/2612.13239" class="text-[#002FA7] underline" target="_blank">2612.13239</a></p>
+                        </div>
+                        <div class="grid grid-cols-3 gap-4 mb-5">                            <div class="bg-[#002FA7] text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">98.00%</div>
+                                <div class="text-xs mt-1">属性估计准确率</div>
+                            </div>
+                            <div class="bg-black text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">+47.63</div>
+                                <div class="text-xs mt-1">相对最强基线（点）</div>
+                            </div>
+                            <div class="bg-gray-600 text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">51.25%</div>
+                                <div class="text-xs mt-1">四个真实任务均分</div>
+                            </div>
+</div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-[#002FA7] text-base leading-[1.5] flex-shrink-0">&#9679;</span>
+                            <p class="font-sans text-[13pt] font-normal text-gray-500 leading-[1.5] m-0">真实任务只有 51.25%：属性估计准并不等于操作可靠，探测动作本身有代价。</p>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

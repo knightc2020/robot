@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 01：Touch in the Loop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 01</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">工业机械臂 · 视触世界动作模型 · 12月8日</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="flex gap-8">
+                    <div class="w-[428px] flex-shrink-0">
+                        <h2 class="font-serif text-[25pt] font-normal text-gray-900 leading-[1.2] mb-4">
+                            触觉入环：三个时间尺度<br>把接触接进动作模型
+                        </h2>
+                        <div class="font-sans text-sm font-normal leading-[1.55]">
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2">核心创新点</h3>
+                            <p class="mb-3">富接触操作的难点在接触瞬间：视觉看不清，力控来不及。TouchCompass 在慢、中、快三个尺度接入触觉——慢层联合预测图像、触觉与动作，中层把触觉与修正量压成「交互状态」调制下一动作块，快层用实时接触修正当前指令。</p>
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2">实验结果</h3>
+                            <ul class="list-disc pl-5 space-y-1">
+                                <li>TouchAtlas：105 项任务、26 类接触行为、32,081 条视触语言动作轨迹</li>
+                                <li>真机平均任务得分 73.75，比最强基线高 23 分</li>
+                                <li>在 TouchAtlas 上预训练后进一步提升到 79.75</li>
+                                <li>触觉同时进入预测与执行两个环节，而非事后校验</li></ul>
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2 mt-3">行业价值</h3>
+                            <p>触觉带宽远低于视觉，却恰好补上接触瞬间的盲区；对插接、装配这类「差一毫米就失败」的工序，这是最便宜的多模态增量。</p>
+                        </div>
+                    </div>
+                    <div class="flex-1">
+                        <div class="bg-gray-50 border border-gray-200 p-6 mb-5">
+                            <div class="font-semibold text-sm text-gray-500 mb-2">论文信息</div>
+                            <p class="text-base font-medium mb-2">Touch in the Loop: A Hierarchical Visuo-Tactile World Action Model for Contact-Rich Manipulation</p>
+                            <p class="text-sm text-gray-600">2026-12-08 · 重要性评分: 93</p>
+                            <p class="text-sm text-gray-600">arXiv: <a href="https://arxiv.org/abs/2612.13532" class="text-[#002FA7] underline" target="_blank">2612.13532</a></p>
+                        </div>
+                        <div class="grid grid-cols-3 gap-4 mb-5">                            <div class="bg-[#002FA7] text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">73.75</div>
+                                <div class="text-xs mt-1">真机任务得分</div>
+                            </div>
+                            <div class="bg-black text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">+23</div>
+                                <div class="text-xs mt-1">领先最强基线</div>
+                            </div>
+                            <div class="bg-gray-600 text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">32,081</div>
+                                <div class="text-xs mt-1">视触轨迹条数</div>
+                            </div>
+</div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-[#002FA7] text-base leading-[1.5] flex-shrink-0">&#9679;</span>
+                            <p class="font-sans text-[13pt] font-normal text-gray-500 leading-[1.5] m-0">代价是触觉硬件与 105 项任务的数据采集；换一种触觉传感器后的迁移尚未验证。</p>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>
