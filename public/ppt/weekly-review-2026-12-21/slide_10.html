@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 08-09</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 08-09</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">人形机器人 · 可微世界模型 / 人形机器人 · 安全强化学习</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="grid grid-cols-2 gap-8">                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">地形与接触梯度</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">SHADOW：用可微世界模型<br>让参考动作看见脚下地形</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">平地参考动作很多，楼梯、斜坡与碎石上的很少；策略要的并不是新动作，而是根据脚下表面调整落脚点与接触时机。SHADOW 用地形锚定的可微世界模型，把地形与接触梯度反传到更早的动作上。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>77,098 次跟踪试验达到 98.1% 成功率</li>
+                                <li>不平地形根相对 MPJPE 比 P-BFM 降低 29%</li>
+                                <li>深度图学生策略部署到 Unitree G1 真机</li>
+                                <li>靠机载深度完成行走、翻滚与翻转</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">★ 86</span>
+                            <span>arxiv: 2612.18505</span>
+                        </div>
+                    </div>
+
+                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">策略与安全证书同解</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">SuperSafe：双层优化<br>同时求策略与安全证书</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">多数全身跟踪策略把跟踪误差当唯一目标，安全靠事后调参补齐。SuperSafe 把全身动作跟踪写成带安全约束的最优控制问题，用双层优化同时求出预算条件跟踪策略与作为安全证书的候选前向不变集。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>预算参数化「愿为安全牺牲多少跟踪性能」</li>
+                                <li>单个策略可跟踪高动态人类动作</li>
+                                <li>真实人形机器人在动态环境中保持安全</li>
+                                <li>安全集合随策略一起求解，而非事后拼接</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">★ 87</span>
+                            <span>arxiv: 2612.22962</span>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>
