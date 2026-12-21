@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>趋势总结</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">TRENDS</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">趋势总结</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <h2 class="font-serif text-[36px] font-normal text-gray-900 mb-7 leading-[1.2]">本周三大技术趋势</h2>
+                <div class="grid grid-cols-3 gap-6">
+                    <div class="border border-gray-200 p-6">
+                        <div class="text-[#002FA7] text-3xl font-serif mb-3">01</div>
+                        <h3 class="font-semibold text-lg text-gray-900 mb-3">世界动作模型开始被拆解、被加速</h3>
+                        <p class="text-sm leading-[1.6]">WAMology 训练 200 多个策略、跑 300 万次闭环试验，把视频预训练、视频损失与未来观测条件化逐一拆开，1.3B 模型仅用 DROID 训练就拿到 RoboLab 49.9% 与 MolmoSpaces 53.6%、算力省 15 倍；L1FT 只换一个 L1 微调目标，就把迭代去噪压成单次前向，RoboTwin 2.0 上最高 +57.4 点、3.3–4.3 倍加速；WAIM 把动作渲染成图像，7,000 小时跨本体数据换来真机 +10.84 点。</p>
+                    </div>
+                    <div class="border border-gray-200 p-6">
+                        <div class="text-[#002FA7] text-3xl font-serif mb-3">02</div>
+                        <h3 class="font-semibold text-lg text-gray-900 mb-3">力与接触改从已有信号里读</h3>
+                        <p class="text-sm leading-[1.6]">ExTra 发现富接触所需的力早已写在示范里——「命令位置与到达位置」之差就是接触偏移，无需力传感器即把 π0.5 从 40% 提到 85%，三个 VLA 全部受益并迁移到另一台柔顺控制器不同的机器人；PokeBot 用 20 美元的力探针与一部手机标定摩擦与质量分布，未见戳动的交互预测误差降低 58%–72%；Sage-DexMan 用三维点流与正运动学补上灵巧手视频-动作的欠定对应，真机 +16.7 点。</p>
+                    </div>
+                    <div class="border border-gray-200 p-6">
+                        <div class="text-[#002FA7] text-3xl font-serif mb-3">03</div>
+                        <h3 class="font-semibold text-lg text-gray-900 mb-3">数据、安全与部署闭环同时推进</h3>
+                        <p class="text-sm leading-[1.6]">EgoCraft 把超过 10 万小时的第一视角人类视频转成多监督语料，RoboCasa365 做到 58.56%；SPAR 用 50 万条轨迹走完持续预训练到边缘部署，9B 模型 LIBERO 99.55%、单卡 92 毫秒/步；Safety Handshakes 用可执行的 assume-guarantee 契约把跨层协同违规降低约一个数量级；DexLoop 的异步边云把后训练周转缩短 3.9–8.3 倍、操作员采集时间减半。</p>
+                    </div>
+                </div>
+                <div class="mt-7 bg-gray-50 border border-gray-200 p-5">
+                    <div class="font-semibold text-sm text-gray-500 mb-2">本周总结</div>
+                    <p class="text-sm leading-[1.6]">15 篇论文的共同点是把钱花在「结构」而不是「参数」上：世界动作模型里最贵的去噪循环可以靠一个损失函数换掉，力觉可以不加传感器而从关节侧读出来，跨本体数据只差一层表示，安全证书可以与策略同时求解。证据等级仍需区别——WAMology 有 200 多个策略与 300 万次闭环试验的受控拆解、SHADOW 有 77,098 次跟踪试验、ExTra 与 SPAR 都给出多组可核对的真机数字；而多数结果来自各自的仿真基准或自建任务集，横向可比性有限，DexLoop 的 95.0% 与 93.1% 也需在其他平台复现。</p>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

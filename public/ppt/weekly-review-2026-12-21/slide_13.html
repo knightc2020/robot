@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 14-15</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 14-15</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">通用与具身智能 · 分层安全契约 / 通用与具身智能 · 边云后训练系统</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="grid grid-cols-2 gap-8">                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">跨层 assume-guarantee</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">Safety Handshakes：<br>让各层守护者互相「握手」</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">物理安全机制给得出硬约束却读不懂上下文，智能体推理读得懂语义却给不出时序与物理保证。Safety Handshakes 在自主栈旁并行架一套守护者层级，二者用可执行、带版本的 assume-guarantee 协议双向交互。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>向下把语义安全义务细化为可执行物理约束</li>
+                                <li>向上传递假设失效与执行反馈，触发情境化恢复</li>
+                                <li>逾 10,000 个仿真回合，违规降低约一个数量级</li>
+                                <li>Franka FR3、Neros Archer 与两款载人航空平台实机验证</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">★ 86</span>
+                            <span>arxiv: 2612.27056</span>
+                        </div>
+                    </div>
+
+                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">边云异步后训练</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">DexLoop：把真机交互<br>与云端学习解耦</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">真机后训练的每一轮都要占用机器人与人力，同步循环让算力与机时互相等待。DexLoop 是一套异步边云基础设施，让真机交互与策略改进并行推进，并支持多机并发与客户端故障时云端训练不中断。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>RoboChallenge Table30 V2 十个任务平均自主成功率 95.0%</li>
+                                <li>16 个挑战性操作任务达到 93.1%</li>
+                                <li>端到端后训练周转缩短 3.9–8.3 倍</li>
+                                <li>操作员采集时间减半，支持 1–16 台真机并发</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">★ 85</span>
+                            <span>arxiv: 2612.29272</span>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

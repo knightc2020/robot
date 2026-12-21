@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 06：L1FT</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 06</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">软件与系统 · 一步动作生成</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="flex gap-8">
+                    <div class="w-[428px] flex-shrink-0">
+                        <h2 class="font-serif text-[25pt] font-normal text-gray-900 leading-[1.2] mb-4">
+                            L1FT：一个 L1 损失<br>把多步去噪压成单次前向
+                        </h2>
+                        <div class="font-sans text-sm font-normal leading-[1.55]">
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2">核心创新点</h3>
+                            <p class="mb-3">世界动作模型把「想象未来」的成本压下来了，动作生成的迭代去噪循环却留了下来。L1FT 只用针对专家动作块的一个 L1 损失微调预训练模型，不改架构、不引入教师蒸馏或额外 critic，就把多步去噪压成单次前向。</p>
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2">实验结果</h3>
+                            <ul class="list-disc pl-5 space-y-1">
+                                <li>FastWAM、ImageWAM、FasterWAM 单次前向达到甚至超过原多步成功率</li>
+                                <li>RoboTwin 2.0 相对原生一步去噪提升 22.2、57.4、24.6 个百分点</li>
+                                <li>速度提升 3.3–4.3 倍</li>
+                                <li>配合硬件加速可达 15.6–24.4 倍（不含 I/O）</li></ul>
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2 mt-3">行业价值</h3>
+                            <p>不改进架构、不蒸馏，只换微调目标就消掉推理链里最贵的一段；对有实时闭环要求的操作部署，这是改动最小的一次加速。</p>
+                        </div>
+                    </div>
+                    <div class="flex-1">
+                        <div class="bg-gray-50 border border-gray-200 p-6 mb-5">
+                            <div class="font-semibold text-sm text-gray-500 mb-2">论文信息</div>
+                            <p class="text-base font-medium mb-2">L1FT: One Pass Is Enough for Action Prediction in World Action Models</p>
+                            <p class="text-sm text-gray-600">2026-12-16 · 重要性评分: 88</p>
+                            <p class="text-sm text-gray-600">arXiv: <a href="https://arxiv.org/abs/2612.27170" class="text-[#002FA7] underline" target="_blank">2612.27170</a></p>
+                        </div>
+                        <div class="grid grid-cols-3 gap-4 mb-5">                            <div class="bg-[#002FA7] text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">3.3-4.3×</div>
+                                <div class="text-xs mt-1">速度提升</div>
+                            </div>
+                            <div class="bg-black text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">+57.4</div>
+                                <div class="text-xs mt-1">RoboTwin 2.0 最优提升</div>
+                            </div>
+                            <div class="bg-gray-600 text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">1步</div>
+                                <div class="text-xs mt-1">单次前向动作预测</div>
+                            </div>
+</div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-[#002FA7] text-base leading-[1.5] flex-shrink-0">&#9679;</span>
+                            <p class="font-sans text-[13pt] font-normal text-gray-500 leading-[1.5] m-0">工程上把去噪步数压到一步会明显掉点，速度与可靠性的权衡此前被认为难以绕开；L1FT 说明这个权衡有一半来自训练目标而非架构。</p>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

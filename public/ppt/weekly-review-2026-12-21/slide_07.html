@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 05：PokeBot</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 05</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">软件与系统 · real2sim 物理标定</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="flex gap-8">
+                    <div class="w-[428px] flex-shrink-0">
+                        <h2 class="font-serif text-[25pt] font-normal text-gray-900 leading-[1.2] mb-4">
+                            PokeBot：一部手机<br>加一次戳动的物理数字孪生
+                        </h2>
+                        <div class="font-sans text-sm font-normal leading-[1.55]">
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2">核心创新点</h3>
+                            <p class="mb-3">PokeBot 用价值 20 美元的力探针与带 LiDAR 的手机，把人工戳动记录转成带摩擦与质量分布的仿真资产：视觉基础模型从彩色视频与深度恢复物体几何与运动，人类凭直觉选有信息量的施力点。</p>
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2">实验结果</h3>
+                            <ul class="list-disc pl-5 space-y-1">
+                                <li>35 个物体与关节部件、404 次留出戳动测试</li>
+                                <li>未见戳动的交互运动预测误差降低 58%–72%</li>
+                                <li>在三种机器人本体上完成 129 次真机迁移实验</li>
+                                <li>整套采集硬件成本只有 20 美元量级</li></ul>
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2 mt-3">行业价值</h3>
+                            <p>real2sim 的瓶颈已从「重建外观」转到「标定交互物理」；用视觉语言模型去猜摩擦与质量分布，得到的仿真常在交互时明显不符，这条低成本管线正好补上这段空白。</p>
+                        </div>
+                    </div>
+                    <div class="flex-1">
+                        <div class="bg-gray-50 border border-gray-200 p-6 mb-5">
+                            <div class="font-semibold text-sm text-gray-500 mb-2">论文信息</div>
+                            <p class="text-base font-medium mb-2">PokeBot: Physics-Ready Digital Twins from a Phone and a Poke</p>
+                            <p class="text-sm text-gray-600">2026-12-15 · 重要性评分: 88</p>
+                            <p class="text-sm text-gray-600">arXiv: <a href="https://arxiv.org/abs/2612.25144" class="text-[#002FA7] underline" target="_blank">2612.25144</a></p>
+                        </div>
+                        <div class="grid grid-cols-3 gap-4 mb-5">                            <div class="bg-[#002FA7] text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">20美元</div>
+                                <div class="text-xs mt-1">整套采集硬件</div>
+                            </div>
+                            <div class="bg-black text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">-58~72%</div>
+                                <div class="text-xs mt-1">交互运动预测误差</div>
+                            </div>
+                            <div class="bg-gray-600 text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">404</div>
+                                <div class="text-xs mt-1">留出戳动测试次数</div>
+                            </div>
+</div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-[#002FA7] text-base leading-[1.5] flex-shrink-0">&#9679;</span>
+                            <p class="font-sans text-[13pt] font-normal text-gray-500 leading-[1.5] m-0">仿真资产只有几何与纹理时策略一到真机就失效；把物理标定做成可复制的便宜工序，替代了逐物体手动调参。</p>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

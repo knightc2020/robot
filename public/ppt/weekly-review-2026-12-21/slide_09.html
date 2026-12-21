@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 07：Camera Is All You Need</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 07</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">工业机械臂 · 富接触力估计</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="flex gap-8">
+                    <div class="w-[428px] flex-shrink-0">
+                        <h2 class="font-serif text-[25pt] font-normal text-gray-900 leading-[1.2] mb-4">
+                            ExTra：没有力传感器，<br>也能学会富接触操作
+                        </h2>
+                        <div class="font-sans text-sm font-normal leading-[1.55]">
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2">核心创新点</h3>
+                            <p class="mb-3">富接触任务需要的力其实早已记录在示范里：在柔性关节机械臂上，按压等价于命令一个到不了的位置，「命令位置与到达位置」之差就是接触偏移。ExTra 让 VLA 只按图像与语言预测运动，再用轻量残差模块从关节运动与电机出力估计的外力矩预测该偏移。</p>
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2">实验结果</h3>
+                            <ul class="list-disc pl-5 space-y-1">
+                                <li>无需力/力矩传感器或触觉皮肤</li>
+                                <li>四个真机富接触任务上 π0.5 成功率从 40% 提升到 85%</li>
+                                <li>三个 VLA 全部获得改善</li>
+                                <li>迁移到第二台采用不同柔顺控制器的机器人</li></ul>
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2 mt-3">行业价值</h3>
+                            <p>把力觉从「加装硬件」变成「从示范与本体信号里读出来」：已有机器人不必改造，已有数据不必重采，插接与装配这类差一毫米就失败的工序最直接受益。</p>
+                        </div>
+                    </div>
+                    <div class="flex-1">
+                        <div class="bg-gray-50 border border-gray-200 p-6 mb-5">
+                            <div class="font-semibold text-sm text-gray-500 mb-2">论文信息</div>
+                            <p class="text-base font-medium mb-2">Camera Is All You Need: Teaching VLA Contact-Rich Manipulation without Force Sensors</p>
+                            <p class="text-sm text-gray-600">2026-12-15 · 重要性评分: 87</p>
+                            <p class="text-sm text-gray-600">arXiv: <a href="https://arxiv.org/abs/2612.24864" class="text-[#002FA7] underline" target="_blank">2612.24864</a></p>
+                        </div>
+                        <div class="grid grid-cols-3 gap-4 mb-5">                            <div class="bg-[#002FA7] text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">40→85%</div>
+                                <div class="text-xs mt-1">π0.5 真机成功率</div>
+                            </div>
+                            <div class="bg-black text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">0</div>
+                                <div class="text-xs mt-1">新增力传感器</div>
+                            </div>
+                            <div class="bg-gray-600 text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">3</div>
+                                <div class="text-xs mt-1">受益的 VLA 数量</div>
+                            </div>
+</div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-[#002FA7] text-base leading-[1.5] flex-shrink-0">&#9679;</span>
+                            <p class="font-sans text-[13pt] font-normal text-gray-500 leading-[1.5] m-0">加装力传感器或触觉蒙皮会带来成本、改造与标定负担，也让已有机器人无法复用；从关节侧的现成信号读力，绕过了这整套开销。</p>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

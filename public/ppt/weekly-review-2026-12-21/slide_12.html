@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 12-13</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 12-13</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">人形机器人 · 灵巧世界动作模型 / 人形机器人 · 第一视角数据预训练</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="grid grid-cols-2 gap-8">                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">补齐视频-动作的欠定对应</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">Sage-DexMan：三维点流<br>约束灵巧手的视频与动作</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">灵巧手上，像素只有到手-物交互与手指关节运动发生后才间接反映动作，视频-动作对应因此欠定。Sage-DexMan 把这条对应沿两条物理过程分解，联合预测未来视频、手-物交互三维点流、运动学定义的手部拓扑与机器人动作。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>用相机投影、局部三维运动与正运动学逐段约束相邻环节</li>
+                                <li>22 个仿真灵巧任务平均成功率提升 5.6 个百分点</li>
+                                <li>6 个真机灵巧任务平均成功率提升 16.7 个百分点</li>
+                                <li>面向人形机器人的多指末端</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">★ 86</span>
+                            <span>arxiv: 2612.24998</span>
+                        </div>
+                    </div>
+
+                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">十万小时第一视角视频</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">EgoCraft：把人类录像<br>炼成多监督 VLA 语料</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">第一视角人类视频量大但缺可靠动作标注，视角与末端运动学也和机器人不同。EgoCraft 先搭自动化流水线，把原始录像转成含视觉序列、视觉问答对与动作轨迹的多监督语料，再用超过 10 万小时的数据预训练 VLA。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>视觉动态、语言 grounding 与操作行为端到端联合学习</li>
+                                <li>RoboCasa365 平均成功率 58.56%</li>
+                                <li>RoboCasa GR1 Tabletop 达到 87.08%</li>
+                                <li>覆盖零样本迁移、少样本适配、长程执行与灵巧操作</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">★ 86</span>
+                            <span>arxiv: 2612.29351</span>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>
