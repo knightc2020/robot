@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>趋势总结</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">TRENDS</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">趋势总结</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <h2 class="font-serif text-[36px] font-normal text-gray-900 mb-7 leading-[1.2]">本周三大技术趋势</h2>
+                <div class="grid grid-cols-3 gap-6">
+                    <div class="border border-gray-200 p-6">
+                        <div class="text-[#002FA7] text-3xl font-serif mb-3">01</div>
+                        <h3 class="font-semibold text-lg text-gray-900 mb-3">智能体开始自己动笔</h3>
+                        <p class="text-sm leading-[1.6]">SIMON 把 50 Hz 全身运动写成可编辑程序，让编码智能体在物理验证器上诊断失败并蒸馏技能，从零解决 1,856 个场景的 98.4%、全程不更新权重；ProDigi 让智能体先写并测试感知、规划与抓取代码，再控双臂 57 个关节，RoboLab-Dex 120 项解出 110 项；ResetBot 用合成的「有力重置」取代逐任务动作参考；OpenXNav 不做任务分类与子任务拆解，16 次实地测试累计 5.270 公里，并完成一次 1.723 公里的室内外送餐。</p>
+                    </div>
+                    <div class="border border-gray-200 p-6">
+                        <div class="text-[#002FA7] text-3xl font-serif mb-3">02</div>
+                        <h3 class="font-semibold text-lg text-gray-900 mb-3">算力与延迟的成本被重新算</h3>
+                        <p class="text-sm leading-[1.6]">MimicNow 用一个世界模型驱动课程，快十倍以上地筛查 129,514 段动作，单卡十次 15 分钟训练即零失败覆盖全库，总算力仅 SuperMimic 的 1/78.4 并零样本上 Unitree G1；PipeKV 把观测编码与流匹配的多步去噪重叠，LIBERO 96.45%、RoboTwin 2.0 91.06% 的同时推理缩短 27.9% 与 26.6%；Roll-JEPA 用潜在未来预测加动作监督，20M 参数单卡两小时训练到 96.7%；RUA-R1 用 7 个仿真器、5 个物理引擎训练，指出多样性比规模更值钱。</p>
+                    </div>
+                    <div class="border border-gray-200 p-6">
+                        <div class="text-[#002FA7] text-3xl font-serif mb-3">03</div>
+                        <h3 class="font-semibold text-lg text-gray-900 mb-3">接触与数据被当成可训练量</h3>
+                        <p class="text-sm leading-[1.6]">DexWLA 用 3.2 万小时第一人称视频把灵巧手做成基础模型，真机 25 Hz、10 个任务零样本 65%、干扰下拼图 92.1%；KIT 把显式的物体-地面接触贯穿三维重建、重定向与策略学习，三个任务各需一段生成视频、成功率 83.8%–92.5%；Belief in Hand 在未知初始姿态下纯靠触觉完成手内重定向，仿真 92%；SafeRobo 攒出 500 小时真实安全数据，可教的机器人则用触觉过程记忆在六个工艺 125 次试验中做到 92%，而微调 VLA 在 60 次试验中一次未成。</p>
+                    </div>
+                </div>
+                <div class="mt-7 bg-gray-50 border border-gray-200 p-5">
+                    <div class="font-semibold text-sm text-gray-500 mb-2">本周总结</div>
+                    <p class="text-sm leading-[1.6]">15 篇放在一起看，智能体不再只是调用工具的中间层，而是直接生产动作的一方：写代码、写重置、写策略，模型权重常常一动不动；算力账也被重新算过——动作库覆盖从按算力换成按课程，推理延迟从串行改成重叠。证据等级仍需区别对待：SIMON 的 1,856 个场景与 MimicNow 的 129,514 段动作属于大规模覆盖，ProDigi 有公开基准 89.2% 的对照；而 KIT 的三个任务各只用一段生成视频、Belief in Hand 的成功率主要在仿真，样本量与任务多样性都有限。</p>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

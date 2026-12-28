@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 08-09</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 08-09</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">人形机器人 · 触觉手内操作 / 工业机械臂 · 触觉过程记忆</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="grid grid-cols-2 gap-8">                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">纯触觉手内重定向</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">Belief in Hand：未知初始姿态<br>也纯靠触觉转过来</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">机械手只用关节位置与力矩测量、不用视觉，也不给任何初始物体姿态，必须在不让物体掉落的前提下通过操作本身把姿态辨识出来。方法联合训练流匹配粒子滤波状态估计器与以完整粒子信念为条件的强化学习策略。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>信息获取行为直接由任务奖励涌现</li>
+                                <li>仿真成功率 92%</li>
+                                <li>零样本迁移到力矩控制人形手，困难物体 76%–95%</li>
+                                <li>不依赖视觉，接触瞬间视野几乎全黑也能工作</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">★ 87</span>
+                            <span>arxiv: 2612.39744</span>
+                        </div>
+                    </div>
+
+                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">触觉过程记忆</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">可教的机器人：用「成功感」<br>做过程记忆与结构迁移</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">把成功定义为产线的单件验收：完整工艺在公差内完成，由机器人自行结束，不需人工干预、重试或重置。每个工艺对应一个模型，由固定的过程图与逐事件完成检测器驱动。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>六种富接触工艺、16 个试件、125 次试验成功率 92%</li>
+                                <li>每个基本操作平均只需 7.4 分钟机器人示教录像</li>
+                                <li>同一工艺免重训迁移到新试件</li>
+                                <li>三个微调前沿 VLA 在 60 次试验中一次未装到位</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">★ 82</span>
+                            <span>arxiv: 2612.30564</span>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 10-11</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 10-11</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">软件与系统 · 推理延迟 / 软件与系统 · 表征压缩</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="grid grid-cols-2 gap-8">                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">渐进式 KV 刷新</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">PipeKV：让观测编码<br>与动作生成重叠执行</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">视觉语言动作模型的延迟有一段天然的串行结构：动作专家要等当前观测编码完成才能开始。PipeKV 让动作专家先基于历史 KV 缓存启动，再随生成过程逐步引入当前观测的缓存。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>LIBERO 上配合 pi-0.5 达到 96.45%</li>
+                                <li>RoboTwin 2.0 上配合 Fast-WAM 达到 91.06%</li>
+                                <li>推理时间分别缩短 27.9% 与 26.6%</li>
+                                <li>在真实机器人的动态场景中完成验证</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">★ 86</span>
+                            <span>arxiv: 2612.37657</span>
+                        </div>
+                    </div>
+
+                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">控制感知的表征压缩</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">Roll-JEPA：压缩世界<br>而不丢失控制信息</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">机器人策略必须忽略相机拍到的绝大部分内容，只保留能预测下一步动作的信息。Roll-JEPA 把潜在空间的未来预测与动作监督结合，端到端训练紧凑表征，无需目标网络与显式防坍缩正则。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>20M 参数策略，单张 RTX 5090 训练两小时</li>
+                                <li>40 个 LIBERO 任务达到 96.7% 成功率</li>
+                                <li>五个仿真基准与两个真实任务上完成评估</li>
+                                <li>动作监督决定哪些信息不能被压掉</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">★ 85</span>
+                            <span>arxiv: 2612.37438</span>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>
