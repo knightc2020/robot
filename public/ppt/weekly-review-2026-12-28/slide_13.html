@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 14-15</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 14-15</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">通用与具身智能 · 安全操作数据 / 软件与系统 · 开源智能体训练</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="grid grid-cols-2 gap-8">                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">真实世界安全数据</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">SafeRobo：500 小时数据<br>把「会停会避」写进模型</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">现有安全研究多半把安全响应与完整操作任务拆开：一边是独立的安全控制器，一边是完整任务数据，连接两者的样本极少。SafeRobo 给出一套操作安全框架，并据此采集数据、整理为完整轨迹。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>500 小时真实操作数据，38,148 条完整轨迹</li>
+                                <li>跨四个机器人平台采集</li>
+                                <li>覆盖裸手干扰、手持物体干扰与非目标障碍避让</li>
+                                <li>继续预训练加任务后训练，真机安全响应与自主恢复改善</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">★ 84</span>
+                            <span>arxiv: 2612.35137</span>
+                        </div>
+                    </div>
+
+                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">反思引导自训练</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">AuroRUA：回到失败根源<br>做反思微调</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">训练开源的机器人操作智能体，缺的不只是模型权重，还需要一套训练循环，把自身失败轨迹变成改进信号。AuroRUA 给出易用的工具集与反思引导的自训练方法 ReF2T。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>不从头盲目重试，回到被判为失败根源的那一轮继续探索</li>
+                                <li>仅用 LIBERO 素材、单台 Franka 仿真臂训练</li>
+                                <li>LIBERO-PRO 四个套件 80.9% 成功率</li>
+                                <li>推理执行速度比依赖大量推理的方法快 5 至 50 倍</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">★ 84</span>
+                            <span>arxiv: 2612.31345</span>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

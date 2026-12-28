@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 02：MimicNow</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 02</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">人形机器人 · 动作追踪课程</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="flex gap-8">
+                    <div class="w-[428px] flex-shrink-0">
+                        <h2 class="font-serif text-[25pt] font-normal text-gray-900 leading-[1.2] mb-4">
+                            MimicNow：世界模型课程<br>把动作追踪压到 15 分钟
+                        </h2>
+                        <div class="font-sans text-sm font-normal leading-[1.55]">
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2">核心创新点</h3>
+                            <p class="mb-3">MimicNow 用同一个世界模型解决两个瓶颈：以世界模型驱动的课程比物理仿真快十倍以上地筛查 BONES-SEED 全部 129,514 段动作，再用基于机器人碰撞几何的可靠区域屏障约束想象更新，定向攻坚顽固失败样本。</p>
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2">实验结果</h3>
+                            <ul class="list-disc pl-5 space-y-1">
+                                <li>世界模型课程筛查 129,514 段动作，快物理仿真十倍以上</li>
+                                <li>单张 RTX 5090 十次 15 分钟训练实现零失败全库覆盖</li>
+                                <li>总算力仅相当于 SuperMimic 的 1/78.4</li>
+                                <li>可零样本部署到实体 Unitree G1</li></ul>
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2 mt-3">行业价值</h3>
+                            <p>动作追踪要的是「数十万段动作零失败覆盖」，成本却按算力算；算力降到 1/78.4 意味着人形机器人的技能库可以按需重训，而不再是一次性的产物。</p>
+                        </div>
+                    </div>
+                    <div class="flex-1">
+                        <div class="bg-gray-50 border border-gray-200 p-6 mb-5">
+                            <div class="font-semibold text-sm text-gray-500 mb-2">论文信息</div>
+                            <p class="text-base font-medium mb-2">MimicNow: Full-Coverage Humanoid Motion Tracking in 15 Minutes via World-Model Curricula</p>
+                            <p class="text-sm text-gray-600">2026-12-23 · 重要性评分: 94</p>
+                            <p class="text-sm text-gray-600">arXiv: <a href="https://arxiv.org/abs/2612.39768" class="text-[#002FA7] underline" target="_blank">2612.39768</a></p>
+                        </div>
+                        <div class="grid grid-cols-3 gap-4 mb-5">                            <div class="bg-[#002FA7] text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">1/78.4</div>
+                                <div class="text-xs mt-1">总算力相对 SuperMimic</div>
+                            </div>
+                            <div class="bg-black text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">129,514</div>
+                                <div class="text-xs mt-1">动作库覆盖零失败</div>
+                            </div>
+                            <div class="bg-gray-600 text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">15min</div>
+                                <div class="text-xs mt-1">单次训练时长</div>
+                            </div>
+</div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-[#002FA7] text-base leading-[1.5] flex-shrink-0">&#9679;</span>
+                            <p class="font-sans text-[13pt] font-normal text-gray-500 leading-[1.5] m-0">少数几段失控在真实机器上就是摔倒或损坏硬件；把覆盖率的瓶颈从算力挪到课程设计，大规模动作库才成为可运维资产。</p>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

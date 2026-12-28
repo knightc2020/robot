@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 03：DexWLA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 03</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">人形机器人 · 灵巧具身基础模型</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="flex gap-8">
+                    <div class="w-[428px] flex-shrink-0">
+                        <h2 class="font-serif text-[25pt] font-normal text-gray-900 leading-[1.2] mb-4">
+                            DexWLA：3.2 万小时视频<br>把灵巧手做成基础模型
+                        </h2>
+                        <div class="font-sans text-sm font-normal leading-[1.55]">
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2">核心创新点</h3>
+                            <p class="mb-3">DexWLA 把智能体灵巧操作拆成两层：通用视觉语言模型负责语义推理，具身基础模型负责反应式物理控制。后者用多粒度语言与视觉提示、横跨第一人称视频到遥操作触觉信号的异构数据、以及融合动力学特权信息的世界建模来训练。</p>
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2">实验结果</h3>
+                            <ul class="list-disc pl-5 space-y-1">
+                                <li>预训练数据扩到 3.2 万小时</li>
+                                <li>灵巧手任务的扩展收益明显高于平行夹爪</li>
+                                <li>真机平台以 25 Hz 运行，10 个任务零样本成功率 65%</li>
+                                <li>加入外部干扰的拼图任务完成率 92.1%</li></ul>
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2 mt-3">行业价值</h3>
+                            <p>夹爪上的经验搬不到二十多个自由度的手上：灵巧手对第一人称数据的扩展斜率被首次量化，「继续堆数据」由此变成一条可以预算的路线。</p>
+                        </div>
+                    </div>
+                    <div class="flex-1">
+                        <div class="bg-gray-50 border border-gray-200 p-6 mb-5">
+                            <div class="font-semibold text-sm text-gray-500 mb-2">论文信息</div>
+                            <p class="text-base font-medium mb-2">DexWLA: Scaling an Embodied Foundation Model to 32k Hours for Agentic Dexterous Manipulation</p>
+                            <p class="text-sm text-gray-600">2026-12-21 · 重要性评分: 93</p>
+                            <p class="text-sm text-gray-600">arXiv: <a href="https://arxiv.org/abs/2612.35449" class="text-[#002FA7] underline" target="_blank">2612.35449</a></p>
+                        </div>
+                        <div class="grid grid-cols-3 gap-4 mb-5">                            <div class="bg-[#002FA7] text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">32k h</div>
+                                <div class="text-xs mt-1">预训练第一人称视频</div>
+                            </div>
+                            <div class="bg-black text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">65%</div>
+                                <div class="text-xs mt-1">10 任务零样本成功率</div>
+                            </div>
+                            <div class="bg-gray-600 text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">92.1%</div>
+                                <div class="text-xs mt-1">干扰下拼图完成率</div>
+                            </div>
+</div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-[#002FA7] text-base leading-[1.5] flex-shrink-0">&#9679;</span>
+                            <p class="font-sans text-[13pt] font-normal text-gray-500 leading-[1.5] m-0">让 VLM 直接管物理执行既要承担推理开销，控制又是开环的；分工之后语义与反应式控制各自运行在自己的时间尺度上。</p>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 06：OpenXNav</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 06</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">自主移动 · 开放世界导航</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="flex gap-8">
+                    <div class="w-[428px] flex-shrink-0">
+                        <h2 class="font-serif text-[25pt] font-normal text-gray-900 leading-[1.2] mb-4">
+                            OpenXNav：让基础模型<br>自己决定去哪、看什么、怎么走
+                        </h2>
+                        <div class="font-sans text-sm font-normal leading-[1.55]">
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2">核心创新点</h3>
+                            <p class="mb-3">OpenXNav 是一个不做任务分类、也不做子任务拆解的开放式导航通用智能体：它以全景视图历史与机器人位姿为上下文，自行查询电子地图并用像素目标引导运动，把「去哪里看什么」也交给模型决定。</p>
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2">实验结果</h3>
+                            <ul class="list-disc pl-5 space-y-1">
+                                <li>累计 5.270 公里的 16 次实地测试</li>
+                                <li>依靠白天照片完成夜间导航</li>
+                                <li>自行找到并读懂现场地图，定位多栋建筑</li>
+                                <li>通过楼梯、扶梯、电梯与天桥，进地铁站、上公交</li></ul>
+                            <h3 class="font-semibold text-base text-[#002FA7] mb-2 mt-3">行业价值</h3>
+                            <p>工程上把导航分层写死的做法，能力边界等于工程师显式写出来的那部分；5.27 公里实地结果支持「不要把智能体脚手架过度工程化」这一论断。</p>
+                        </div>
+                    </div>
+                    <div class="flex-1">
+                        <div class="bg-gray-50 border border-gray-200 p-6 mb-5">
+                            <div class="font-semibold text-sm text-gray-500 mb-2">论文信息</div>
+                            <p class="text-base font-medium mb-2">OpenXNav: A Generalist Physical Agent That Decides Where to Look and Where to Go</p>
+                            <p class="text-sm text-gray-600">2026-12-23 · 重要性评分: 90</p>
+                            <p class="text-sm text-gray-600">arXiv: <a href="https://arxiv.org/abs/2612.39195" class="text-[#002FA7] underline" target="_blank">2612.39195</a></p>
+                        </div>
+                        <div class="grid grid-cols-3 gap-4 mb-5">                            <div class="bg-[#002FA7] text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">5.27km</div>
+                                <div class="text-xs mt-1">16 次实地测试里程</div>
+                            </div>
+                            <div class="bg-black text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">1.723km</div>
+                                <div class="text-xs mt-1">单次室内外送餐距离</div>
+                            </div>
+                            <div class="bg-gray-600 text-white p-4 text-center rounded">
+                                <div class="text-2xl font-bold">0</div>
+                                <div class="text-xs mt-1">任务分类与子任务拆解</div>
+                            </div>
+</div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-[#002FA7] text-base leading-[1.5] flex-shrink-0">&#9679;</span>
+                            <p class="font-sans text-[13pt] font-normal text-gray-500 leading-[1.5] m-0">分层模块稳定、可调试，代价是没想到的场景被排除在能力之外；通用智能体换来覆盖，牺牲的是可解释性。</p>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

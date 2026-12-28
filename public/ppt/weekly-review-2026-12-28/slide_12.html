@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=1280, initial-scale=1.0" name="viewport" />
+    <title>重点论文 12-13</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+    <div class="slide-container w-[1280px] h-[720px] overflow-hidden relative aspect-[16/9] flex flex-col bg-white text-gray-600">
+        <div class="relative z-10 flex flex-col w-full h-full p-[30px]">
+            <header class="flex justify-between items-center pb-2 mb-7 border-b border-black">
+                <div class="font-sans text-lg font-semibold text-gray-900 uppercase">KEY RESEARCH 12-13</div>
+                <div id="header" class="text-sm font-semibold text-gray-900 font-sans">人形机器人 · 智能体重置 / 人形机器人 · 具身智能体灵巧操作</div>
+            </header>
+            <main class="flex-1 flex flex-col justify-center">
+                <div class="grid grid-cols-2 gap-8">                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">智能体重置合成</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">ResetBot：不再要动作参考<br>让智能体合成重置</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">人形移动作业通常依赖逐任务采集或生成的动作参考，成本高，也难覆盖多样的起始与目标构型。ResetBot 让编码智能体在任务工作包线内合成并验证「有力重置」，同时恢复执行器目标与底层控制器历史。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>策略可从承重的中间接触状态接管</li>
+                                <li>冻结的行为基础模型作为平衡先验</li>
+                                <li>多任务共享奖励，学到目标条件的全身技能</li>
+                                <li>在实体人形上评估仿真到真机的迁移</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">★ 88</span>
+                            <span>arxiv: 2612.31359</span>
+                        </div>
+                    </div>
+
+                    <div class="border border-gray-200 p-5 flex flex-col">
+                        <div class="text-[#002FA7] text-sm font-semibold mb-3">57 关节双臂智能体</div>
+                        <h3 class="font-serif text-[21pt] font-normal text-gray-900 mb-3 leading-[1.2]">ProDigi：智能体先写代码<br>再控 57 个关节</h3>
+                        <div class="text-sm leading-[1.6] mb-4 flex-1">
+                            <p class="mb-2">智能体策略此前的证据几乎都来自装平行夹爪的机械臂。ProDigi 让智能体在见到任务前先自行编写并测试感知、运动规划与抓取代码，随后按相机图像与关节读数逐秒规划双臂灵巧机器人的全部 57 个关节。</p>
+                            <ul class="list-disc pl-4 space-y-1">
+                                <li>RoboLab-Dex 解出 120 项任务中的 110 项（91.7%）</li>
+                                <li>超过 RoboLab-120 已发表最佳 89.2%</li>
+                                <li>实体机器人零样本完成 15 次试验中的 12 次</li>
+                                <li>消融显示前置准备与躯干可动性贡献最大</li></ul>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-gray-500">
+                            <span class="font-semibold text-[#002FA7]">★ 87</span>
+                            <span>arxiv: 2612.41434</span>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>
